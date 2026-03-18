@@ -1,0 +1,38 @@
+body {
+    font-family: sans-serif;
+}
+
+main img {
+   Height: 176px;
+}
+
+.FYRIA {
+    Height: 176px;
+}
+
+.FYRA{
+    Height: 176px;
+}
+
+footer p {
+    background-color: #BE7531;
+    padding: 20px;
+}
+
+header {
+    background-color: #BE7531;
+   height: 70px;
+   padding: 20px;
+}
+
+header img {
+    Height: 59px;
+}
+
+header h1{
+    text-align: center;
+}
+
+main{
+    margin: 10px;
+}
